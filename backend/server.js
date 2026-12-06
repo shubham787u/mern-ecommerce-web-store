@@ -2,14 +2,14 @@ import express from "express";
 import helmet from "helmet";
 import cors from "cors";
 import cookieParser from "cookie-parser";
-import productRoutes from "./routes/product.routes.js";
-import authRoutes from "./routes/auth.routes.js";
+import productRoutes from "./src/routes/product.routes.js";
+import authRoutes from "./src/routes/auth.routes.js";
 // import dotenv from "dotenv";
 // dotenv.config();
 
 import "dotenv/config";
-import connectDB from "./config/db.js";
-import errorMiddleware from "./middlewares/errorMiddleware.js";
+import connectDB from "./src/config/db.js";
+import errorMiddleware from "./src/middlewares/errorMiddleware.js";
 const app = express();
 
 app.use(express.json());
