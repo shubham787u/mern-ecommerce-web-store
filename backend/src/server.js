@@ -6,6 +6,7 @@ import productRoutes from "./routes/product.routes.js";
 import authRoutes from "./routes/auth.routes.js";
 // import dotenv from "dotenv";
 // dotenv.config();
+
 import "dotenv/config";
 import connectDB from "./config/db.js";
 import errorMiddleware from "./middlewares/errorMiddleware.js";
